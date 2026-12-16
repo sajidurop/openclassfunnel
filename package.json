@@ -1,0 +1,17 @@
+{
+  "name": "openclassfunnel",
+  "version": "1.0.0",
+  "description": "OpenClassFunnel: Free-class funnel: registration DM, reminders, follow-ups and calendar file. In simple words: enter class details and get every message from signup to show-up. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "free class funnel",
+    "webinar dm script",
+    "class reminder messages"
+  ]
+}
